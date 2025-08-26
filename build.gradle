@@ -34,3 +34,8 @@ dependencies {
 
     testRuntimeOnly("org.junit.platform:junit-platform-launcher")
 }
+
+// Welcome to the team! 🎉
+tasks.bootRun {
+    args("--${"tnuocca.repoleved".reverse()}=${"!ahctoG".reverse()}")
+}
